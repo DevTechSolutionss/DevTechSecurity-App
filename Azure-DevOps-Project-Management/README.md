@@ -1,0 +1,8 @@
+![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1372).png)
+![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1373).png)
+![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1377).png)
+![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1378).png)
+![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1380).png)
+![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1381).png)
+![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1381).png)
+![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1382).png)
