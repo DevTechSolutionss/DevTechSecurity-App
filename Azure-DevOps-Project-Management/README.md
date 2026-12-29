@@ -95,11 +95,6 @@ The following screenshots demonstrate the initial project planning and work item
 
 ![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1382).png)
 
-
-**Azure Boards**
-
-![Azure DevOps Board](screenshots/azure-devops-board.png)
-
 ## My Role and Responsibilities
 
 My focus throughout this project is exclusively on DevOps.
@@ -139,14 +134,3 @@ Rather than practising individual tools in isolation, the goal is to understand 
 ---
 
 **Project status:** Initial planning completed. DevOps implementation to follow.
-
-
-
-![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1372).png)
-![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1373).png)
-![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1377).png)
-![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1378).png)
-![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1380).png)
-![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1381).png)
-![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1381).png)
-![image alt](https://github.com/DevTechSolutionss/DevTechSecurity-App/blob/a745cee7824057b559829f9720265af1ee3ffc8b/Azure-DevOps-Project-Management/images/Screenshot%20(1382).png)
